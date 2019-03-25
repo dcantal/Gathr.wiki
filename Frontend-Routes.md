@@ -33,7 +33,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `GroupForm`
 + `/groups/:groupId`
   + `GroupShow`
-    +`EventIndexItem`
+    + `Calendar`
+    + `EventIndexItem`
 + `/:groupId/events`
   + `EventIndex`
     + `EventIndexItem`
