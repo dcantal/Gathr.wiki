@@ -29,7 +29,6 @@
 
 + index on `name, unique: true`
 + index on `hometown`
-+ index on `description`
 
 ## `memberships`
 | column name       | data type | details                          |
